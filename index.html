@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Linkedin Cover</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <div id="cover-grid">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/go/go-original-wordmark.svg" alt="golang" />
+        <img src="https://cdn.simpleicons.org/raylib" alt="raylib">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg"
+            alt="python">
+        <img src="https://cdn.simpleicons.org/django" alt="django">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytest/pytest-original-wordmark.svg"
+            alt="pytest">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bruno/bruno-original-wordmark.svg"
+            alt="bruno" class="border" />
+        <img src="assets/turso-logo-illustrated.svg" alt="turso" />
+        <img src="https://cdn.simpleicons.org/graphql" alt="graphql">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original-wordmark.svg"
+            alt="sqlite" class="border">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg"
+            alt="postgres">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"
+            alt="mysql" class="border">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original-wordmark.svg"
+            alt="mariadb" class="border">
+        <img src="https://cdn.simpleicons.org/javascript" alt="javascript">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-plain.svg"
+            alt="typescript">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="linux">
+        <img src="https://cdn.simpleicons.org/alpinelinux" alt="alpine">
+        <img src="https://cdn.simpleicons.org/archlinux" alt="arch">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg"
+            alt="docker" class="border">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original-wordmark.svg" alt="git">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original-wordmark.svg"
+            alt="githubactions">
+        <img src="https://cdn.simpleicons.org/gnubash" alt="bash">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg" alt="vim">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original-wordmark.svg"
+            alt="neovim" class="border">
+        <img src="https://cdn.simpleicons.org/lua" alt="lua">
+    </div>
+    <script>
+        const grid = document.querySelector("#cover-grid");
+        const count = grid.children.length;
+        const columns = Math.ceil(count / 2);
+
+        grid.style.gridTemplateColumns = `repeat(${columns}, 1fr)`;
+    </script>
+
+</body>
+
+</html>

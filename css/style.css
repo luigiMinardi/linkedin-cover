@@ -1,0 +1,35 @@
+html {
+    background-color: #403d52;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cover-grid {
+    display: grid;
+    gap: .5em;
+    padding-left: 1em;
+    padding-top: 1em;
+    /*
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #403d52;
+    */
+}
+
+#cover-grid img {
+    width: 96px;
+    height: 96px;
+}
+
+.border {
+    filter:
+        drop-shadow(1px 0 0 #e0def4) drop-shadow(-1px 0 0 #e0def4) drop-shadow(0 1px 0 #e0def4) drop-shadow(0 -1px 0 #e0def4);
+}
