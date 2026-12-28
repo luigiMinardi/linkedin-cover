@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Linkedin Cover</title>
     <link href="css/style.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/html-to-image@2.3.60/dist/html-to-image.js"></script>
 </head>
 
 <body>
@@ -46,12 +47,28 @@
             alt="neovim" class="border">
         <img src="https://cdn.simpleicons.org/lua" alt="lua">
     </div>
-    <script>
-        const grid = document.querySelector("#cover-grid");
-        const count = grid.children.length;
-        const columns = Math.ceil(count / 2);
 
-        grid.style.gridTemplateColumns = `repeat(${columns}, 1fr)`;
+    <script>
+        const W = 1584, H = 396;
+        const grid = document.querySelector("#cover-grid");
+        grid.style.gridTemplateColumns = `repeat(${Math.ceil(grid.children.length / 2)}, 1fr)`;
+
+        document.body.style.cursor = "pointer";
+        document.body.addEventListener("click", async () => {
+            const dataUrl = await htmlToImage.toPng(document.body, {
+                width: W,
+                height: H,
+                pixelRatio: 1,
+                cacheBust: true,
+                // only the clone gets these, so your live page never changes
+                style: {width: `${W}px`, height: `${H}px`, minHeight: "0"},
+            });
+
+            const a = document.createElement("a");
+            a.href = dataUrl;
+            a.download = `linkedin-cover-${W}x${H}.png`;
+            a.click();
+        });
     </script>
 
 </body>

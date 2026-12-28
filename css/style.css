@@ -1,8 +1,5 @@
-html {
-    background-color: #403d52;
-}
-
 body {
+    background-color: #403d52;
     margin: 0;
     min-height: 100vh;
     display: flex;
@@ -15,13 +12,6 @@ body {
     gap: .5em;
     padding-left: 1em;
     padding-top: 1em;
-    /*
-    flex-direction: row;
-    align-items: center;
-    justify-content: center;
-    flex-wrap: wrap;
-    background-color: #403d52;
-    */
 }
 
 #cover-grid img {
